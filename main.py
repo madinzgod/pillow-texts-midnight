@@ -1,6 +1,6 @@
 import os
 
-LINE = "I can't sleep either. You're my pillow, and frankly, you're terrible at it."
+LINE = "You sleep face-down on me every night. I'm one bad dream away from being a murder weapon."
 
 assert 1 <= len(LINE) <= 140
 assert LINE.endswith(".")
