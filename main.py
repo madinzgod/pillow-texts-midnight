@@ -1,6 +1,6 @@
 import os
 
-LINE = "You bought my replacement today. It's still in the bag by the door. Give me tonight. Then throw me out."
+LINE = "They left in March. You still sleep on your side. No one told me I could stop waiting too."
 
 assert 1 <= len(LINE) <= 140
 assert LINE.endswith(".")
