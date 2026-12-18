@@ -1,6 +1,6 @@
 import os
 
-LINE = "You talk in your sleep. Last night you confessed everything. I remember every word."
+LINE = "I've absorbed every 3 a.m. panic since childhood. I'm not a pillow anymore. I'm evidence."
 
 assert 1 <= len(LINE) <= 140
 assert LINE.endswith(".")
